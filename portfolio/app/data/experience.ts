@@ -17,11 +17,11 @@ export const experience: Experience[] = [
     period: "Jun 2026 - Present",
     location: "Málaga, Spain",
     description: [
-      "Technical Lead & Platform Architect on Bank of Ireland's enterprise generative AI platform.",
+      "Technical Lead & Platform Architect on a major bank's enterprise generative AI platform.",
     ],
     projects: [
       {
-        name: "Bank of Ireland – Enterprise AI Platform",
+        name: "Financial Services – Enterprise AI Platform",
         bullets: [
           "Lead technical delivery of the platform, heading four engineers and a delivery lead, and act as the single technical interface to bank stakeholders, security and governance forums",
           "Took a console-built MVP to a governed, multi-environment production platform, codified in Terraform and approved through architecture, security and governance review, live on 30 June 2026",

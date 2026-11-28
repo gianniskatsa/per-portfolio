@@ -22,7 +22,7 @@ export default function About() {
           </h1>
           <p className="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
             I&apos;m an AI Data Platform Engineer and Technical Lead at Accenture, based in Spain. I lead
-            the technical delivery of Bank of Ireland&apos;s enterprise generative AI platform: a central,
+            the technical delivery of a major bank&apos;s enterprise generative AI platform: a central,
             governed gateway on AWS through which every model call passes, with guardrails, PII masking,
             rate limiting, audit and cost attribution applied in one place, and business teams running
             AI agents on top of it. I also design the data layer that AI depends on, from document ingestion and

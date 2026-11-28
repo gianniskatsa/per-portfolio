@@ -75,7 +75,7 @@ export default function Home() {
             </h2>
             <p className="text-gray-600 dark:text-gray-300 text-lg leading-relaxed">
               AI Data Platform Engineer and Technical Lead with 5+ years of software engineering experience. I lead the
-              technical delivery of Bank of Ireland&apos;s enterprise generative AI platform on AWS, where every model call
+              technical delivery of a major bank&apos;s enterprise generative AI platform on AWS, where every model call
               passes through a governed Amazon Bedrock gateway that applies guardrails, PII masking, audit and cost
               attribution. I also design the data side, from document ingestion and retrieval to run-time access control.
               My foundation is Java, Spring Boot and microservices, and I take designs through security review and
