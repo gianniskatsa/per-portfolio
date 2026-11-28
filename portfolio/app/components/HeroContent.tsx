@@ -32,10 +32,10 @@ export default function HeroContent() {
                 Giannis Katsanakis
             </h1>
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-800 dark:text-gray-200 mt-3 md:mt-4">
-                Senior Software Engineer
+                AI Data Platform Engineer & Technical Lead
             </h2>
             <p className="text-lg sm:text-xl md:text-2xl text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
-                Building enterprise-scale distributed systems with Java, Spring Boot, and AWS
+                Building governed generative AI and data platforms on AWS
             </p>
             <div className="flex justify-center">
                 <Link

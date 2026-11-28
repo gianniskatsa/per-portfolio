@@ -1,4 +1,5 @@
 import { Project } from "../types/project";
+import { SITE_URL } from "./site";
 
 export const projects: Project[] = [
   {
@@ -11,7 +12,7 @@ export const projects: Project[] = [
     technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Framer Motion"],
     imageUrl: "/images/hero/london-docklands-hero.jpg",
     githubUrl: "https://github.com/gianniskatsa/per-portfolio",
-    liveUrl: "https://portfolio.giannisk.dev",
+    liveUrl: SITE_URL,
     featured: true,
     completionDate: "2025-02",
     category: "web",

@@ -20,10 +20,15 @@ export default function About() {
             About Me
           </h1>
           <p className="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
-            Senior Software Engineer with 5+ years of experience specializing in Java, Spring Boot,
-            and microservices architecture. Expert in building enterprise-scale distributed systems
-            using clean code principles, TDD/BDD methodologies, and domain-driven design. Strong
-            advocate for code quality, automated testing, and Agile delivery.
+            I&apos;m an AI Data Platform Engineer and Technical Lead at Accenture, based in Spain. I lead
+            the technical delivery of Bank of Ireland&apos;s enterprise generative AI platform: a central,
+            governed gateway on AWS through which every model call passes, with guardrails, PII masking,
+            rate limiting, audit and cost attribution applied in one place, and business teams running
+            AI agents on top of it. I also design the data layer that AI depends on, from document ingestion and
+            retrieval to run-time entitlement over confidential content. Before AI, I spent years building
+            Java and Spring Boot microservices for clients such as Sainsbury&apos;s and the UK Home Office,
+            and I bring the same production standards to AI: systems that are reliable, observable, secure
+            and accountable for what they cost.
           </p>
         </MotionDiv>
       </section>
@@ -43,7 +48,7 @@ export default function About() {
             <div className="space-y-8">
               {experience.map((job, index) => (
                 <MotionDiv
-                  key={job.company}
+                  key={`${job.company}-${job.period}`}
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ delay: index * 0.2 }}
                   viewport={{ once: true }}

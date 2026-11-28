@@ -3,24 +3,36 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import Navbar from "./components/layout/Navbar";
 import Footer from "./components/layout/Footer";
+import { SITE_URL } from "./data/site";
 
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://portfolio.giannisk.dev'),
-  title: "Giannis Katsanakis - Senior Software Engineer",
-  description: "Senior Software Engineer specializing in Java, Spring Boot, microservices, and AWS cloud-native solutions",
+  metadataBase: new URL(SITE_URL),
+  title: "Giannis Katsanakis | AI Data Platform Engineer & Technical Lead",
+  description:
+    "AI Data Platform Engineer and Technical Lead at Accenture, building governed generative AI platforms on AWS with Amazon Bedrock, RAG, agentic systems and Terraform.",
   keywords: [
-    "portfolio",
-    "web development",
-    "frontend",
-    "backend",
-    "full-stack",
-    "react",
-    "next.js",
-    "typescript",
-    "java",
-    "spring boot"
+    "Giannis Katsanakis",
+    "Ioannis Katsanakis",
+    "AI data platform engineer",
+    "AI platform architect",
+    "technical lead",
+    "generative AI",
+    "Amazon Bedrock",
+    "Bedrock AgentCore",
+    "Bedrock Knowledge Bases",
+    "RAG",
+    "agentic AI",
+    "LLM platform",
+    "data platform",
+    "AWS",
+    "Terraform",
+    "platform engineering",
+    "Java",
+    "Spring Boot",
+    "Accenture",
+    "Spain",
   ],
   authors: [{ name: "Giannis Katsanakis" }],
   creator: "Giannis Katsanakis",
@@ -33,13 +45,15 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_GB",
     siteName: "Giannis Katsanakis Portfolio",
-    title: "Giannis Katsanakis - Senior Software Engineer",
-    description: "Senior Software Engineer specializing in Java, Spring Boot, microservices, and AWS cloud-native solutions",
+    title: "Giannis Katsanakis | AI Data Platform Engineer & Technical Lead",
+    description:
+      "AI Data Platform Engineer and Technical Lead at Accenture, building governed generative AI platforms on AWS with Amazon Bedrock, RAG, agentic systems and Terraform.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Giannis Katsanakis - Senior Software Engineer",
-    description: "Senior Software Engineer specializing in Java, Spring Boot, microservices, and AWS cloud-native solutions",
+    title: "Giannis Katsanakis | AI Data Platform Engineer & Technical Lead",
+    description:
+      "AI Data Platform Engineer and Technical Lead at Accenture, building governed generative AI platforms on AWS with Amazon Bedrock, RAG, agentic systems and Terraform.",
   },
 };
 
