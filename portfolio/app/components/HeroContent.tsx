@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
+import DownloadCvButton from "./DownloadCvButton";
 
 export default function HeroContent() {
     const fadeIn = {
@@ -37,13 +38,14 @@ export default function HeroContent() {
             <p className="text-lg sm:text-xl md:text-2xl text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
                 Building governed generative AI and data platforms on AWS
             </p>
-            <div className="flex justify-center">
+            <div className="flex flex-wrap justify-center gap-4">
                 <Link
                     href="/contact"
                     className="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-full font-medium transition-colors"
                 >
                     Contact Me
                 </Link>
+                <DownloadCvButton />
             </div>
         </motion.div>
     );

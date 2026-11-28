@@ -1,6 +1,7 @@
 "use client";
 
 import { MotionDiv } from "../components/MotionDiv";
+import DownloadCvButton from "../components/DownloadCvButton";
 import { experience } from "../data/experience";
 import { expertise } from "../data/skills";
 
@@ -30,6 +31,9 @@ export default function About() {
             and I bring the same production standards to AI: systems that are reliable, observable, secure
             and accountable for what they cost.
           </p>
+          <div className="flex justify-center">
+            <DownloadCvButton />
+          </div>
         </MotionDiv>
       </section>
 
