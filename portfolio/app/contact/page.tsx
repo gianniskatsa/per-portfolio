@@ -8,7 +8,7 @@ export default function Contact() {
   const contactInfo = [
     {
       title: "Location",
-      details: "London, England, United Kingdom",
+      details: "Spain",
       icon: (
         <svg
           className="w-6 h-6"
@@ -52,7 +52,7 @@ export default function Contact() {
     },
     {
       title: "Professional Role",
-      details: "Senior Software Engineer Consultant",
+      details: "AI Data Platform Engineer & Technical Lead, Accenture",
       icon: (
         <svg
           className="w-6 h-6"
@@ -85,8 +85,8 @@ export default function Contact() {
             Get in Touch
           </h1>
           <p className="text-xl text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
-            I am always interested in hearing about new opportunities and collaborations.
-            Feel free to reach out if you would like to discuss a project or just want to connect.
+            I&apos;m always happy to talk about governed generative AI, AI data platforms or new
+            opportunities. Feel free to reach out if you would like to discuss a project or just want to connect.
           </p>
         </MotionDiv>
       </section>

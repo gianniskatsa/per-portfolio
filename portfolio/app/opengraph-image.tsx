@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Giannis Katsanakis - Senior Software Engineer";
+export const alt = "Giannis Katsanakis, AI Data Platform Engineer & Technical Lead";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -45,7 +45,7 @@ export default async function Image() {
               fontWeight: 400,
             }}
           >
-            Senior Software Engineer
+            AI Data Platform Engineer & Technical Lead
           </div>
           <div
             style={{
@@ -54,7 +54,7 @@ export default async function Image() {
               marginTop: "12px",
             }}
           >
-            Java | Spring Boot | AWS | Microservices | Kubernetes
+            Generative AI on AWS | Amazon Bedrock | RAG | Agentic Systems | Terraform | Java
           </div>
         </div>
       </div>
