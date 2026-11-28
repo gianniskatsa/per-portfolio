@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+/* Make dark: utilities follow the .dark class on <html> (Tailwind v4 ignores darkMode in tailwind.config.ts) */
+@custom-variant dark (&:where(.dark, .dark *));
+
 /* Define theme colours for Tailwind utilities */
 @theme {
     --color-background: #ffffff;
